@@ -1,0 +1,2 @@
+This document collects questions frequently asked by idm-connector-bobj developers, along with answers that might be useful.
+* [[How to keep plain-text documents in sync with their Markdown counterparts?]]
