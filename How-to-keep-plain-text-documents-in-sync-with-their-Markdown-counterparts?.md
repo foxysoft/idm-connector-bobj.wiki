@@ -1,4 +1,4 @@
-On Ubuntu/Debian, this can easily be done using the GFM (GitHub Flavored Markdown) renderer Redcarpet and the browser w3m, both of which are console programs. To install:
+On Ubuntu/Debian, this can be easily done using the GFM (GitHub Flavored Markdown) renderer Redcarpet and the browser w3m, both of which are console programs. To install:
 
     sudo apt-get install ruby-redcarpet w3m
 
