@@ -2,7 +2,7 @@ This page lists aggregate results of performing the connector's [[Test Catalog]]
 
 Any release combinations of IDM and BOBJ not listed here have not been tested, which means they may or may not work.
 
-If you're using the connector on a release combination not listed here, please send your test results to contact@foxysoft.de. We'll publish them here. Should you find any issues, please report them using the projects's issue tracker.
+If you're using the connector on a release combination not listed here, please send your test results to contact@foxysoft.de. We'll publish them here. Should you find any issues, please report them using the projects's [issue tracker](../../issues).
 
 Connector|IDM|DB|BOBJ|Tester|Date|Result
 ---|---|---|---|---|---|---
