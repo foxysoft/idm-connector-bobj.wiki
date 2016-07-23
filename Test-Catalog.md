@@ -9,6 +9,6 @@ M02|**Create new user** |Log on to BOBJ as new user
 M03|**Modify user master data** |Display user master data in CMC
 M04|**Enable/disable user** |Display user aliases in CMC and check all are disabled
 M05|**Set user's password** |Log on to BOBJ using new password
-M06|**Add user member to group** |Display user's "Member of" in CMC
-M07|**Remove user member from group** |Display user's "Member of" in CMC
+M06|**Add user to group** |Display user's "Member of" in CMC
+M07|**Remove user from group** |Display user's "Member of" in CMC
 M08|**Delete user** |User no longer shows up in list of all users in CMC
