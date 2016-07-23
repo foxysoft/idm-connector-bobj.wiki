@@ -6,6 +6,6 @@ If you're using the connector on a release combination not listed here, please s
 
 Connector|IDM|DB|BOBJ|Tester|Date|Result
 ---|---|---|---|---|---|---
-1.0.0|7.2 SP8|MSS|4.2 SP2|Foxysoft|2016-07-18|PASS
-1.0.0|7.2 SP8|ORA|4.2 SP2|Foxysoft|2016-07-18|PASS
-1.0.0|7.2 SP8|DB2|4.2 SP2|Foxysoft|2016-07-18|PASS
+1.0.0|7.2 SP8|MSS|4.2 SP2|Foxysoft|2016-07-18|**PASS**
+1.0.0|7.2 SP8|ORA|4.2 SP2|Foxysoft|2016-07-18|**PASS**
+1.0.0|7.2 SP8|DB2|4.2 SP2|Foxysoft|2016-07-18|**PASS**
