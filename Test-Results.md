@@ -1,0 +1,9 @@
+This page lists aggregate results of performing the connector's [[Test Catalog]] for different releases of SAP IDM and SAP BusinessObjects BI Platform (SBOP). A result value of **PASS** means that **all** test cases of the catalog **passed**, while **FAILED** means that **at least one** test case **failed**. Any release combinations of IDM and SBOP not listed have not been tested, which means they may or may not work.
+
+If you're using the connector on a release combination not listed here, please send your test results to contact@foxysoft.de. We'll publish them here. Should you find any issues during your tests, please report them via the projects's issue tracker.
+
+Connector|IDM|DB|SBOP|Tester|Date|Result
+---|---|---|---|---|---|---
+1.0.0|7.2 SP8|MSS|4.2 SP2|Foxysoft|2016-07-18|PASS
+1.0.0|7.2 SP8|ORA|4.2 SP2|Foxysoft|2016-07-18|PASS
+1.0.0|7.2 SP8|DB2|4.2 SP2|Foxysoft|2016-07-18|PASS
