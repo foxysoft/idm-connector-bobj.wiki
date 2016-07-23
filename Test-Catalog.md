@@ -7,7 +7,7 @@ Test Case ID|Test Case Title|How to Verify
 M01|**Perform initial load** |Search and display details of BOBJ groups in IDM
 M02|**Create new user** |Log on to BOBJ as new user
 M03|**Modify user master data** |Display user master data in CMC
-M04|**Enable/disable user** |Display user aliases in CMC and check all are disabled
+M04|**Enable/disable user** |Display user aliases in CMC and check all are enabled/disabled
 M05|**Set user's password** |Log on to BOBJ using new password
 M06|**Add user to group** |Display user's "Member of" in CMC
 M07|**Remove user from group** |Display user's "Member of" in CMC
