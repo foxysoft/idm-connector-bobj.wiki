@@ -9,7 +9,7 @@ With a little proficiency in PKI concepts and the openssl tool, you can fix this
 * Import the root CA certificate into the JRE and hence make it trusted using `keytool -import ...`
 
 ## Semi-automatic Approach
-Use the script **mvn_import_cacert** included in src/scripts of this project's source distribution starting from version 1.0.3 to automate the above steps. Supply the hostname of the Maven repository that gives the error, e.g.
+Use the script **mvn_import_cacert** included in src/scripts of this project's source distribution starting from version 1.0.2 to automate the above steps. Supply the hostname of the Maven repository that gives the error, e.g.
 
     ./mvn_import_cacert repo.maven.apache.org
 
