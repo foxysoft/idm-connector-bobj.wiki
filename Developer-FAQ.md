@@ -2,3 +2,4 @@ This document collects questions frequently asked by idm-connector-bobj develope
 * [[How to preview Markdown documents locally?]]
 * [[How to keep plain-text documents in sync with their Markdown counterparts?]]
 * [[How to resolve "peer not authenticated" or "unable to find valid certification path to requested target" build problems?]]
+* [[How to resolve "java.lang.UnsupportedClassVersionError Unsupported major.minor version 51.0" build problems?]]
