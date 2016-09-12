@@ -1,4 +1,4 @@
-This problem occurs when you try to use any Maven version higher than 3.2.5 with Java 6, which is no supported.
+This problem occurs when you try to use any Maven version higher than 3.2.5 with Java 6, which is not supported.
 
 You have two options:
 
