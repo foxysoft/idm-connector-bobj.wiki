@@ -3,5 +3,5 @@
 * [[Developer FAQ]]
 * [[Test Catalog]]
 * [[Test Results]]
-* [Installation Tutorial](http://scn.sap.com/community/idm/blog/2016/07/24/installing-the-sap-businessobjects-connector)
+* [Installation Tutorial for 7.2](https://blogs.sap.com/2016/07/24/installing-the-sap-businessobjects-connector/)
 * [[Release Workflow]]
