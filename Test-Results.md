@@ -1,5 +1,5 @@
 # Introduction
-This page lists aggregate results of performing the connector's [[Test Catalog]] for different releases of SAP&reg; IDM and SAP&reg; BusinessObjects&trade; BI Platform (BOBJ). A result value of **PASS** means that **all** test cases of the catalog **passed**, while **FAILED** means that **at least one** test case **failed**. If additional information on failed tests is available, it is provided in the details table at the end of this page.
+This page lists aggregate results of performing the connector's [[Test Catalog]] for different releases of SAP&reg; IDM and SAP&reg; BusinessObjects&trade; BI Platform (BOBJ). A result value of **PASS** means that **all** test cases of the catalog **passed**, while **FAIL** means that **at least one** test case **failed**. If additional information on failed tests is available, it is provided in the details table at the end of this page.
 
 Any release combinations of IDM and BOBJ not listed here have not been tested, which means they may or may not work.
 
