@@ -9,6 +9,7 @@ If you're using the connector on a release combination not listed here, please s
 Connector|IDM|DB|BOBJ|Tester|Date|Result
 ---|---|---|---|---|---|---
 1.1.0-RC1|7.2 SP8|MSS|4.1 SP6|Foxysoft|2017-02-03|**PASS**
+1.1.0-RC1|7.2 SP8|MSS|4.2 SP2|Foxysoft|2017-02-03|**PASS**
 1.1.0-RC1|8.0 SP0|MSS|4.1 SP6|Foxysoft|2017-02-01|**PASS**
 1.1.0-RC1|8.0 SP0|MSS|4.2 SP2|Foxysoft|2017-02-01|**PASS**
 1.1.0-RC1|8.0 SP0|DB2|4.1 SP6|Foxysoft|2017-02-01|**FAIL [`[1]`](#c1)**
