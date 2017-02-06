@@ -4,4 +4,4 @@ On Ubuntu/Debian, this can be easily done using the GFM (GitHub Flavored Markdow
 
 All plain text documents generated from the project's Markdown files must use **UTF-8 encoding** and adhere to a **maximum line length of 80**. To produce such files, use:
 
-    redcarpet --parse-tables <DOC>.md | w3m -T text/html -dump -cols 80 -O UTF-8 > <DOC>.txt
+    redcarpet --parse-no_intra_emphasis --parse-tables <DOC>.md | w3m -T text/html -dump -cols 80 -O UTF-8 > <DOC>.txt
