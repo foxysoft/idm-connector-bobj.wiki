@@ -1,7 +1,7 @@
 This document describes which steps need to be performed in order to release a new version of idm-connector-bobj.
 
 * Execute all test cases of the [[test catalog]] on all supported IDM/BOBJ release combinations
-* Update the [CHANGELOG](../blob/master/CHANGELOG.md) by adding a section for the new release and by updating compare links
+* Add section for new relase to [CHANGELOG](../blob/master/CHANGELOG.md) and update compare links
 * Verify plain text documents are in sync with their Markdown counterparts (see [[here|How to keep plain-text documents in sync with their Markdown counterparts?]])
 * Commit any changes performed up to this point: `git commit -m 'Fix issue#A and issue#B'`
 * Update version in [pom.xml](../blob/master/pom.xml) (**remove -SNAPSHOT**)
