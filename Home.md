@@ -2,6 +2,7 @@
 # Content for Users
 * [Installation Tutorial for 8.0](https://blogs.sap.com/2017/02/08/installing-the-sap-businessobjects-connector-on-sap-idm-8.0/)
 * [Installation Tutorial for 7.2](https://blogs.sap.com/2016/07/24/installing-the-sap-businessobjects-connector/)
+* [Creating a Service User with Minimal Privileges](https://blogs.sap.com/2017/02/09/creating-a-service-user-for-the-sap-businessobjects-connector/)
 * [[Why do some of the connector's job logs display an empty page?]]
 
 # Content for Developers
