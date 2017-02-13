@@ -1,4 +1,4 @@
-The connector's JavaScript functions use [JSDoc](http://usejsdoc.org/)-style comments for API documentation. You can generate an HTML version of this API documentation directly from Maven using
+All of the connector's JavaScript sources use [JSDoc](http://usejsdoc.org/)-style comments for API documentation. You can generate an HTML version of this API documentation directly from Maven using
 
 `mvn site`
 
