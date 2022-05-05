@@ -8,6 +8,8 @@ If you're using the connector on a release combination not listed here, please s
 # Test Results Overview
 Connector|IDM|DB|BOBJ|Tester|Date|Result
 ---|---|---|---|---|---|---
+1.2.0-RC1|8.0 SP5|ORA|4.2 SP6|Foxysoft|2022-05-05|**PASS**
+1.2.0-RC1|8.0 SP5|SYB|4.2 SP6|Foxysoft|2022-04-29|**PASS**
 1.1.0-RC1|7.2 SP8|DB2|4.1 SP6|Foxysoft|2017-02-07|**PASS**
 1.1.0-RC1|7.2 SP8|DB2|4.2 SP2|Foxysoft|2017-02-07|**PASS**
 1.1.0-RC1|7.2 SP8|ORA|4.1 SP6|Foxysoft|2017-02-06|**PASS**
