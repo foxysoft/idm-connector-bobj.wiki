@@ -5,6 +5,7 @@
 * [Creating a Service User with Minimal Privileges](https://blogs.sap.com/2017/02/09/creating-a-service-user-for-the-sap-businessobjects-connector/)
 * [[Why do some of the connector's job logs display an empty page?]]
 * [[Does the connector work on SAP Sybase ASE?]]
+* [[What does this error mean: Function importClass must be called with a class; had "[JavaPackage com.crystaldecisions.sdk.framework.CrystalEnterprise]" instead?]]
 
 # Content for Developers
 * [[Developer FAQ]]
