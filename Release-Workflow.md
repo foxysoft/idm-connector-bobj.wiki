@@ -5,10 +5,10 @@ This document describes which steps need to be performed in order to release a n
 * Verify plain text documents are in sync with their Markdown counterparts (see [[here|How to keep plain-text documents in sync with their Markdown counterparts?]])
 * Commit any changes performed up to this point: `git commit -m 'Fix issue#A and issue#B'`
 * Update version in [pom.xml](../blob/master/pom.xml) (**remove -SNAPSHOT**)
-* `commit -m 'Release version x.y.z'` <= this is the release commit
+* `git commit -m 'Release version x.y.z'` <= this is the release commit
 * Create a signed release tag: `git tag -s x.y.z -m 'x.y.z'`
 * Update version in pom.xml (**increment number, add -SNAPSHOT**)
-* `commit -m 'Update version to x.y.z+1-SNAPSHOT'`
+* `git commit -m 'Update version to x.y.z+1-SNAPSHOT'`
 * Push changes and tags: `git push --follow-tags origin master`
 * Perform a clean build of the release: `mvn clean && git checkout x.y.z && mvn package`
 * Draft a new release for tag x.y.z on GitHub
