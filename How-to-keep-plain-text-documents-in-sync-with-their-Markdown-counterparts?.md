@@ -9,8 +9,5 @@ All plain text documents generated from the project's Markdown files must use **
 To do this for all Markdown files in the current directory, use
 
 ```bash
-for i in *.md; do \
-$(redcarpet --parse-no_intra_emphasis --parse-tables $i \
-| w3m -T text/html -dump -cols 80 -O UTF-8 > "${i%.*}.txt"); \
-done
+for i in *.md; do redcarpet --parse-no_intra_emphasis --parse-tables "$i" | w3m -T text/html -dump -cols 80 -O UTF-8 > "${i%.*}.txt"; done
 ```
